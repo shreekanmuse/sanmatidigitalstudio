@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="glow" cx="77.5%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#FFDD44" stop-opacity="0.22" />
+      <stop offset="30%" stop-color="#FFAA00" stop-opacity="0.14" />
+      <stop offset="58%" stop-color="#FF7700" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0c1526" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080f" />
+      <stop offset="100%" stop-color="#0c1322" />
+    </linearGradient>
+    <linearGradient id="flame" x1="100" y1="122" x2="100" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7700" />
+      <stop offset="48%" stop-color="#FFAA00" />
+      <stop offset="88%" stop-color="#FFDD44" />
+      <stop offset="100%" stop-color="#FFF0A8" />
+    </linearGradient>
+    <linearGradient id="bowl" x1="40" y1="100" x2="160" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFDD44" />
+      <stop offset="52%" stop-color="#FFAA00" />
+      <stop offset="100%" stop-color="#FF7700" />
+    </linearGradient>
+    <radialGradient id="core" cx="50%" cy="62%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF2" />
+      <stop offset="55%" stop-color="#FFF2B8" />
+      <stop offset="100%" stop-color="#FFDD44" stop-opacity="0.2" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <g stroke="#1c2a42" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="480" x2="1200" y2="480" />
+    <line x1="120" y1="0" x2="120" y2="630" />
+    <line x1="1080" y1="0" x2="1080" y2="630" />
+  </g>
+  <g fill="none" stroke="#00d8f5" opacity="0.28">
+    <circle cx="930" cy="315" r="190" stroke-width="1.2" />
+    <circle cx="930" cy="315" r="132" stroke-width="1" stroke-dasharray="6 8" />
+    <circle cx="930" cy="315" r="78" stroke="#FFAA00" stroke-width="1.2" stroke-opacity="0.45" />
+  </g>
+  <circle cx="930" cy="125" r="5" fill="#00d8f5" />
+  <circle cx="798" cy="315" r="4" fill="#e2e8f0" />
+  <circle cx="1028" cy="408" r="4" fill="#00d8f5" />
+  <g transform="translate(830, 215)">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M100 32 C104 42, 114 55, 121 69 C129 85, 126 105, 114 116 C109 120, 104 122, 100 122 C96 122, 91 120, 86 116 C74 105, 71 85, 79 69 C86 55, 96 42, 100 32 Z M100 68 C97 75, 91 83, 88 92 C85 103, 90 115, 100 119 C110 115, 115 103, 112 92 C109 83, 103 75, 100 68 Z" fill="url(#flame)" />
+    <path d="M100 84 C98 90, 93 96, 92 103 C91 110, 94.5 117, 100 119.5 C105.5 117, 109 110, 108 103 C107 96, 102 90, 100 84 Z" stroke="#FFAA00" stroke-width="3" stroke-linejoin="round" fill="none" />
+    <path d="M100 96.5 C98 101.8, 96.2 105.6, 96.2 109.2 C96.2 112.4, 97.9 115, 100 116 C102.1 115, 103.8 112.4, 103.8 109.2 C103.8 105.6, 102 101.8, 100 96.5 Z" fill="url(#core)" />
+    <path d="M100 120.5 C100.3 123.5, 100 126.5, 99.6 129.5" stroke="url(#bowl)" stroke-width="3" stroke-linecap="round" fill="none" />
+    <path d="M42 88 C58 107, 81 124, 108 128 C127 131, 144 128, 158 124 C153 135, 147 143, 140 148.5 M42 88 C42.5 112, 49.5 135, 62.5 148.5" stroke="url(#bowl)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M42 148.5 C57 151.5, 70 145.5, 86 146.2 C100 146.8, 108 153, 123 151.2 C136 149.6, 144 146.5, 158 148.8" stroke="url(#bowl)" stroke-width="2.9" stroke-linecap="round" fill="none" />
+  </g>
+  <text x="115" y="260" font-family="Space Grotesk, sans-serif" font-size="88" font-weight="700" fill="#f8fafc" letter-spacing="-2">Sanmati<tspan fill="#00d8f5">.</tspan></text>
+  <text x="115" y="335" font-family="Inter, sans-serif" font-size="34" font-weight="500" fill="#e2e8f0">Your Business Deserves a Digital Identity.</text>
+  <text x="115" y="392" font-family="Inter, sans-serif" font-size="22" fill="#8b9ab2">Digital Web Development Studio · HC—001</text>
+</svg>

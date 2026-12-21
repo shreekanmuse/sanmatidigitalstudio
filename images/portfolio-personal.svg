@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="studioGlow" cx="72%" cy="18%" r="68%">
+      <stop offset="0%" stop-color="#00d8f5" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#0e223d" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bottomGlow" cx="22%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#00d8f5" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080f" />
+      <stop offset="50%" stop-color="#070b14" />
+      <stop offset="100%" stop-color="#0a1120" />
+    </linearGradient>
+    <linearGradient id="frameRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d8f5" stop-opacity="0.58" />
+      <stop offset="35%" stop-color="#94a3b8" stop-opacity="0.25" />
+      <stop offset="70%" stop-color="#334155" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#00d8f5" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="archA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb" />
+      <stop offset="55%" stop-color="#b8bfc9" />
+      <stop offset="100%" stop-color="#6b7280" />
+    </linearGradient>
+    <linearGradient id="archB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2430" />
+      <stop offset="100%" stop-color="#0d111a" />
+    </linearGradient>
+    <linearGradient id="archC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4d8de" />
+      <stop offset="100%" stop-color="#8b95a5" />
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#000000" flood-opacity="0.72" />
+    </filter>
+    <clipPath id="screenClip">
+      <rect x="130" y="66" width="1020" height="588" rx="16" />
+    </clipPath>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <rect width="1280" height="720" fill="url(#studioGlow)" />
+  <rect width="1280" height="720" fill="url(#bottomGlow)" />
+
+  <!-- Ambient horizon line -->
+  <line x1="0" y1="620" x2="1280" y2="620" stroke="#00d8f5" stroke-opacity="0.08" stroke-width="1" />
+
+  <!-- Floating Glass Browser Frame -->
+  <g filter="url(#dropShadow)">
+    <rect x="128" y="64" width="1024" height="592" rx="18" fill="#0d1322" stroke="url(#frameRim)" stroke-width="1.6" />
+  </g>
+
+  <!-- Browser Screen Contents (Swiss Minimalist Architect Portfolio) -->
+  <g clip-path="url(#screenClip)">
+    <!-- Canvas Background (Crisp gallery off-white) -->
+    <rect x="130" y="66" width="1020" height="588" fill="#f3f3f0" />
+
+    <!-- Subtle Swiss Grid Lines -->
+    <g stroke="#d9d9d4" stroke-width="1">
+      <line x1="130" y1="120" x2="1150" y2="120" />
+      <line x1="406" y1="120" x2="406" y2="654" />
+      <line x1="772" y1="120" x2="772" y2="654" />
+      <line x1="130" y1="364" x2="1150" y2="364" />
+    </g>
+
+    <!-- Minimal Portfolio Header -->
+    <circle cx="164" cy="93" r="4.5" fill="#111827" />
+    <circle cx="180" cy="93" r="4.5" fill="#c7cbd1" />
+    <circle cx="196" cy="93" r="4.5" fill="#c7cbd1" />
+    <text x="236" y="98" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" letter-spacing="2.4">KABIR MEHTA</text>
+    <text x="900" y="98" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#525866" letter-spacing="1.4">WORK</text>
+    <text x="978" y="98" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#525866" letter-spacing="1.4">STUDIO</text>
+    <text x="1064" y="98" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827" letter-spacing="1.4">CONTACT</text>
+
+    <!-- Left Hero Typography Column -->
+    <text x="166" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#6b7280" letter-spacing="2">SPATIAL DESIGN · 01—04</text>
+    <text x="166" y="218" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#0f172a" letter-spacing="-1.6">Form,</text>
+    <text x="166" y="264" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#0f172a" letter-spacing="-1.6">Light &amp;</text>
+    <text x="166" y="310" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-size="42" font-weight="400" fill="#475569" letter-spacing="-1.6">Silence.</text>
+    <rect x="166" y="330" width="44" height="2" fill="#0f172a" />
+
+    <!-- Featured Architectural Interior Study (Center/Right Top) -->
+    <g>
+      <rect x="424" y="142" width="330" height="202" fill="url(#archA)" />
+      <!-- Minimalist concrete arch perspective -->
+      <rect x="424" y="276" width="330" height="68" fill="#a4adb8" />
+      <path d="M510 344 L510 218 A78 78 0 0 1 666 218 L666 344 Z" fill="#1f242d" />
+      <path d="M538 344 L538 226 A52 52 0 0 1 642 226 L642 344 Z" fill="#e8e8e4" />
+      <polygon points="538,344 642,344 600,276 558,276" fill="#c7ccd2" />
+      <polygon points="424,344 510,344 510,276 424,300" fill="#7d8692" opacity="0.55" />
+      <text x="438" y="164" font-family="ui-monospace, monospace" font-size="9" fill="#334155" letter-spacing="1.2">FIG. 01 — MONOLITH PAVILION</text>
+    </g>
+
+    <!-- Sculptural Staircase Study (Right Top) -->
+    <g>
+      <rect x="790" y="142" width="324" height="202" fill="url(#archB)" />
+      <circle cx="980" cy="238" r="88" fill="none" stroke="#f3f3f0" stroke-opacity="0.16" stroke-width="1" />
+      <path d="M846 344 Q882 180 1020 180 Q1068 180 1114 218 L1114 344 Z" fill="#2c3442" />
+      <path d="M882 344 Q912 212 1022 212 Q1074 212 1114 252 L1114 344 Z" fill="#e6e7e9" fill-opacity="0.9" />
+      <path d="M918 344 Q944 248 1026 248 Q1078 248 1114 290 L1114 344 Z" fill="#171d28" />
+      <line x1="810" y1="168" x2="880" y2="168" stroke="#00d8f5" stroke-width="1.5" stroke-opacity="0.7" />
+      <text x="810" y="188" font-family="ui-monospace, monospace" font-size="9" fill="#cbd5e1" letter-spacing="1.2">FIG. 02 — HELIX GALLERY</text>
+    </g>
+
+    <!-- Bottom Left Project Index -->
+    <text x="166" y="400" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b" letter-spacing="1.4">SELECTED ARCHIVE</text>
+    <g font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">
+      <text x="166" y="440">01</text>
+      <text x="206" y="440">Courtyard House</text>
+      <line x1="166" y1="458" x2="386" y2="458" stroke="#cfd2d6" stroke-width="1" />
+      <text x="166" y="492">02</text>
+      <text x="206" y="492">Monolith Pavilion</text>
+      <line x1="166" y1="510" x2="386" y2="510" stroke="#cfd2d6" stroke-width="1" />
+      <text x="166" y="544">03</text>
+      <text x="206" y="544">Atelier North</text>
+      <line x1="166" y1="562" x2="386" y2="562" stroke="#cfd2d6" stroke-width="1" />
+      <text x="166" y="596" fill="#64748b">04</text>
+      <text x="206" y="596" fill="#64748b">Glass Terrace</text>
+    </g>
+
+    <!-- Bottom Center Architectural Elevation -->
+    <g>
+      <rect x="424" y="384" width="330" height="232" fill="url(#archC)" />
+      <!-- Minimalist daylight courtyard columns -->
+      <rect x="424" y="556" width="330" height="60" fill="#687280" />
+      <rect x="466" y="420" width="24" height="156" fill="#1a1f28" />
+      <rect x="528" y="420" width="24" height="156" fill="#1a1f28" />
+      <rect x="590" y="420" width="24" height="156" fill="#1a1f28" />
+      <rect x="652" y="420" width="24" height="156" fill="#1a1f28" />
+      <rect x="444" y="410" width="266" height="18" fill="#111827" />
+      <!-- Cast diagonal shadows -->
+      <polygon points="490,576 520,576 544,616 510,616" fill="#2c3340" opacity="0.45" />
+      <polygon points="552,576 582,576 606,616 572,616" fill="#2c3340" opacity="0.45" />
+      <polygon points="614,576 644,576 668,616 634,616" fill="#2c3340" opacity="0.45" />
+      <text x="438" y="636" font-family="ui-monospace, monospace" font-size="9" fill="#475569" letter-spacing="1.2">CONCEPT STUDY — ARCHITECTURAL PORTFOLIO</text>
+    </g>
+
+    <!-- Bottom Right Minimalist Sculptural Form -->
+    <g>
+      <rect x="790" y="384" width="324" height="232" fill="#e6e6e1" />
+      <rect x="852" y="438" width="120" height="140" fill="#161b24" />
+      <circle cx="988" cy="494" r="64" fill="#b4bcc6" fill-opacity="0.88" />
+      <circle cx="988" cy="494" r="28" fill="#f3f3f0" />
+      <line x1="818" y1="600" x2="1086" y2="600" stroke="#9aa2ae" stroke-width="1" />
+      <text x="790" y="636" font-family="ui-monospace, monospace" font-size="9" fill="#475569" letter-spacing="1.2">MINIMAL SWISS GRID · HC—001</text>
+    </g>
+  </g>
+</svg>
